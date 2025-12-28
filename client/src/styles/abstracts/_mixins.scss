@@ -1,0 +1,59 @@
+@use 'variables' as *;
+
+/* =========================================
+   Responsive Mixin
+   ========================================= */
+
+@mixin respond-to($breakpoint) {
+  @if $breakpoint ==mobile {
+    @media (max-width: $bp-mobile) {
+      @content;
+    }
+  }
+
+  @else if $breakpoint ==tablet {
+    @media (max-width: $bp-tablet) {
+      @content;
+    }
+  }
+
+  @else if $breakpoint ==desktop {
+    @media (min-width: $bp-desktop) {
+      @content;
+    }
+  }
+}
+
+/* =========================================
+   Utility Mixins
+   ========================================= */
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================================
+   Theme-safe Card Style
+   ========================================= */
+
+@mixin card-style {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: $radius-md;
+  padding: $space-md;
+  box-shadow: $shadow-md;
+  color: var(--color-text-main);
+}
+
+/* =========================================
+   Surface Panel (Reusable)
+========================================= */
+
+@mixin surface-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: $radius-md;
+  box-shadow: $shadow-md;
+}

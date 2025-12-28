@@ -1,0 +1,63 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.user-dashboard-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: $space-2xl;
+    text-align: center;
+}
+
+.dashboard-header {
+    margin-bottom: $space-2xl;
+
+    h1 {
+        margin-bottom: 12px;
+    }
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: center;
+    gap: $space-xl;
+    margin-bottom: $space-2xl;
+}
+
+.stat-card {
+    padding: $space-xl;
+    min-width: 300px;
+
+    h3 {
+        color: var(--color-text-muted);
+        font-size: $font-md;
+        margin-bottom: $space-md;
+    }
+
+    .stat-value {
+        font-size: 3rem;
+        font-weight: 700;
+        color: var(--color-text-main);
+        margin-bottom: $space-md;
+
+        .stat-total {
+            font-size: 1.5rem;
+            color: var(--color-text-muted);
+            font-weight: 400;
+        }
+    }
+}
+
+.progress-bar-bg {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: $radius-lg;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: var(--accent-gradient);
+    border-radius: $radius-lg;
+    transition: width 1s ease-out;
+}

@@ -1,0 +1,70 @@
+@use '../base/reset';
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: $space-lg;
+    background: var(--bg-gradient);
+}
+
+.login-card {
+    @include surface-panel;
+    width: 100%;
+    max-width: 400px;
+    padding: $space-2xl;
+    text-align: center;
+    border: 1px solid var(--card-border);
+    box-shadow: var(--card-shadow);
+
+    h1 {
+        font-size: $font-xxl;
+        margin-bottom: $space-sm;
+        background: var(--accent-gradient);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+        color: var(--color-text-muted);
+        margin-bottom: $space-2xl;
+    }
+}
+
+.input-group {
+    margin-bottom: $space-xl;
+    text-align: left;
+
+    label {
+        display: block;
+        margin-bottom: $space-xs;
+        font-size: $font-sm;
+        color: var(--color-text-main);
+        font-weight: 500;
+    }
+
+    input {
+        width: 100%;
+        padding: 0.75rem;
+        border-radius: $radius-sm;
+        border: 1px solid var(--color-border);
+        background: var(--color-surface);
+        color: var(--color-text-main);
+        outline: none;
+        transition: border-color 0.2s;
+
+        &:focus {
+            border-color: #6366f1;
+        }
+    }
+}
+
+.btn-primary.full-width {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: $font-md;
+}

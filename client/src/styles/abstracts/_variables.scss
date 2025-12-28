@@ -1,0 +1,53 @@
+$header-height: 64px;
+$sidebar-width: 280px;
+$schema-sidebar-width: 200px;
+$prompt-sidebar-width: 350px;
+
+$space-xxs: 4px;
+$space-xs: 8px;
+$space-sm: 12px;
+$space-md: 16px;
+$space-lg: 24px;
+$space-xl: 32px;
+$space-2xl: 48px;
+
+$radius-xs: 4px;
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 16px;
+$radius-xl: 20px;
+
+$font-xs: 0.75rem;
+$font-sm: 0.85rem;
+$font-md: 1rem;
+$font-lg: 1.25rem;
+$font-xl: 1.5rem;
+$font-xxl: 2rem;
+
+$font-regular: 400;
+$font-medium: 500;
+$font-semibold: 600;
+$font-bold: 700;
+
+
+$z-header: 50;
+$z-dropdown: 100;
+$z-modal: 200;
+$z-tooltip: 300;
+$z-overlay: 400;
+
+/* Transitions */
+$transition-fast: 0.15s ease-in-out;
+$transition-normal: 0.25s ease;
+$transition-slow: 0.4s ease;
+
+/* Shadows (semantic, NOT colors) */
+$shadow-sm: var(--shadow-sm);
+$shadow-md: var(--shadow-md);
+$shadow-lg: var(--shadow-lg);
+
+/* Utility */
+$container-max-width: 1600px;
+$bp-mobile: 768px;
+$bp-tablet: 1024px;
+$bp-desktop: 1280px;
