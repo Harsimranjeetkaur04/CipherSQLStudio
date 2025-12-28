@@ -1,4 +1,5 @@
 # Data-Flow Diagram 
+> The diagram was manually conceptualized and drawn by me to reflect the real backend execution flow, and later documented in Mermaid for clarity.
 
 ```mermaid
 sequenceDiagram
