@@ -1,6 +1,4 @@
-# Data-Flow Diagram Reference
-
-*Requirement: The assignment asks for a hand-drawn diagram. Use this Mermaid logic as a reference to draw your own.*
+# Data-Flow Diagram 
 
 ```mermaid
 sequenceDiagram
